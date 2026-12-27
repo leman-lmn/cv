@@ -1,233 +1,278 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Amy Naura – One Page Resume</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amy Naura — Portfolio Staff Dapur & Frontliner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <div class="layout">
-    <!-- Sidebar Kiri (Fixed) -->
+    <!-- Sidebar Kiri (Sticky) -->
     <aside class="sidebar">
       <div class="sidebar-top">
-        <button class="menu-toggle" aria-label="Toggle Menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-
         <div class="page-indicator">
-          <span>05</span>
+          <span>01</span>
           <div class="line"></div>
           <span>06</span>
         </div>
-
-        <nav class="nav-menu">
-          <a href="#home">Home</a>
-          <a href="#services">Services</a>
-          <a href="#portfolio">Portfolio</a>
-          <a href="#resume">Resume</a>
-          <a href="#skills">Skills</a>
-          <a href="#contact">Contact</a>
+        <nav class="nav-links">
+          <a href="#home">Beranda</a>
+          <a href="#services">Layanan</a>
+          <a href="#portfolio">Galeri</a>
+          <a href="#experience">Pengalaman</a>
+          <a href="#skills">Keahlian</a>
+          <a href="#contact">Kontak</a>
         </nav>
+      </div>
 
-        <div class="profile-info">
-          <div class="info-item">
-            <span class="label">NAME</span>
-            <p>Amy Stone</p>
-          </div>
-          <div class="info-item">
-            <span class="label">ROLE</span>
-            <p>Frontliner</p>
-          </div>
-          <div class="info-item">
-            <span class="label">EMAIL</span>
-            <p>aminaura1234@gmail.com</p>
-          </div>
-          <div class="info-item">
-            <span class="label">PHONE</span>
-            <p>0857 7015 2438</p>
-          </div>
+      <div class="sidebar-info">
+        <div class="info-group">
+          <small>NAMA</small>
+          <p>Amy Naura</p>
         </div>
-
+        <div class="info-group">
+          <small>PERAN</small>
+          <p>Staff Dapur & Frontliner</p>
+        </div>
+        <div class="info-group">
+          <small>EMAIL</small>
+          <p>amynaura@example.com</p>
+        </div>
+        <div class="info-group">
+          <small>TELEPON</small>
+          <p>(+62) 812 3456 7890</p>
+        </div>
         <div class="signature">Amy Naura</div>
       </div>
 
-      <div class="sidebar-bottom">
-        <span class="big-number">05</span>
-        <span class="dot-indicator"></span>
-      </div>
+      <div class="big-number">01</div>
     </aside>
 
-    <!-- Konten Utama -->
+    <!-- Konten Utama Kanan -->
     <main class="content">
-      <!-- Section 1: Home / Hero -->
-      <section id="home" class="section hero">
-        <p class="subtitle">Hello. My name is</p>
-        <h1 class="hero-title">Amy Naura</h1>
-        <p class="hero-desc">
-          Staf dapur yang berdedikasi dengan keahlian dalam persiapan bahan, 
-          pengolahan menu sesuai standar resep, pengelolaan stok, 
-          dan menjaga standar kebersihan area kerja secara konsisten
-        </p>
-        <div class="social-links">
-          <a href="#">LINKEDIN</a>
-          <a href="#">TIK-TOK</a>
-          <a href="#">INSTAGRAM</a>
+      
+      <!-- 01. Home / Hero -->
+      <section id="home" class="hero">
+        <div class="hero-text">
+          <span class="subtitle">Halo. Nama saya</span>
+          <h1>Amy Naura</h1>
+          <p>
+            Profesional kuliner dan pelayanan pelanggan dengan pengalaman mengelola operasional dapur 
+            yang cepat, higienis, sekaligus menyambut tamu dengan ramah di area depan (frontliner).
+          </p>
+          <div class="socials">
+            <a href="#contact">LINKEDIN</a>
+            <a href="#contact">INSTAGRAM</a>
+            <a href="#contact">WHATSAPP</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=900&q=80" alt="Amy Naura - Staff Dapur & Frontliner">
         </div>
       </section>
 
-      <!-- Section 2: Services -->
-      <section id="services" class="section">
-        <h2 class="section-title">Services</h2>
+      <!-- 02. Services / Keahlian Utama -->
+      <section id="services" class="section services-section">
         <div class="services-grid">
           <div class="service-card">
-            <h3>Design</h3>
-            <p>A full stack allaround designer that may or may not include a guide for specific creative people.</p>
+            <div class="icon">🍳</div>
+            <h3>Persiapan Dapur</h3>
+            <p>Menyiapkan bahan baku (food prep), memotong sayuran, serta menjaga kesegaran stok harian dengan standar kebersihan tinggi.</p>
           </div>
           <div class="service-card">
-            <h3>Develop</h3>
-            <p>Tellus pharetra erat tristique erat donec dignissim etiam sed malesik enim sodales lorem ipsum.</p>
+            <div class="icon">🤝</div>
+            <h3>Pelayanan Tamu</h3>
+            <p>Menyambut pelanggan dengan ramah, mencatat pesanan secara akurat, dan memastikan pengalaman bersantap yang nyaman.</p>
           </div>
           <div class="service-card">
-            <h3>Write</h3>
-            <p>Vestibulum consequat, dignissim tellus sollicitudin vulputate elit aliquet ullamcorper feugiat nisi.</p>
+            <div class="icon">💳</div>
+            <h3>Operasional Kasir</h3>
+            <p>Mengoperasikan mesin POS, menangani transaksi tunai maupun non-tunai, serta merekap laporan penjualan harian dengan teliti.</p>
           </div>
           <div class="service-card">
-            <h3>Promote</h3>
-            <p>Quam facilisi nunc faucibus at porttitor vestibulum consequat dignissim tellus sollicitudin.</p>
+            <div class="icon">✨</div>
+            <h3>Sanitasi & Kerapian</h3>
+            <p>Memastikan area dapur dan meja pelanggan selalu bersih, steril, dan sesuai prosedur keamanan pangan (food safety).</p>
           </div>
         </div>
-        <div class="btn-group">
-          <a href="#" class="btn btn-outline">Download CV</a>
-          <a href="#portfolio" class="btn btn-solid">Check My Portfolio</a>
+
+        <div class="services-desc">
+          <h2>Layanan</h2>
+          <p class="lead">
+            Siap bekerja di lingkungan restoran, kafe, maupun katering dengan ritme cepat dan mengutamakan kepuasan pelanggan.
+          </p>
+          <p>
+            Pengalaman di dua lini sekaligus—dapur dan frontliner—membuat saya memahami alur kerja F&B dari hulu ke hilir. 
+            Saya terbiasa berkomunikasi efektif antara tim dapur dan tim pelayanan agar pesanan tersaji tepat waktu dan sesuai standar.
+          </p>
+          <div class="btn-group">
+            <a href="#contact" class="btn">Download CV</a>
+            <a href="#portfolio" class="btn btn-outline">Lihat Galeri Kerja</a>
+          </div>
         </div>
       </section>
 
-      <!-- Section 3: Portfolio -->
+      <!-- 03. Portfolio / Galeri Kerja -->
       <section id="portfolio" class="section">
-        <h2 class="section-title">Portfolio</h2>
+        <h2>Galeri Kerja</h2>
         <div class="portfolio-grid">
-          <div class="portfolio-item"><strong>Home</strong><span>Text</span></div>
-          <div class="portfolio-item"><strong>Stairways</strong><span>Image</span></div>
-          <div class="portfolio-item"><strong>Sneakers</strong><span>Video</span></div>
-          <div class="portfolio-item"><strong>Design</strong><span>Text</span></div>
-          <div class="portfolio-item"><strong>Leaf</strong><span>Image</span></div>
-          <div class="portfolio-item"><strong>Bottle</strong><span>Text</span></div>
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=80" alt="Food Prep & Operasional Dapur">
+            <div class="overlay">
+              <h4>Food Prep</h4>
+              <span>Dapur</span>
+            </div>
+          </div>
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=80" alt="Pelayanan Kafe & Frontliner">
+            <div class="overlay">
+              <h4>Front of House</h4>
+              <span>Pelayanan</span>
+            </div>
+          </div>
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80" alt="Plating Hidangan">
+            <div class="overlay">
+              <h4>Plating Menu</h4>
+              <span>Dapur</span>
+            </div>
+          </div>
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=80" alt="Transaksi Kasir & POS">
+            <div class="overlay">
+              <h4>Kasir & POS</h4>
+              <span>Frontliner</span>
+            </div>
+          </div>
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="Penyajian Minuman & Kafe">
+            <div class="overlay">
+              <h4>Penyajian Minuman</h4>
+              <span>Bar & Kafe</span>
+            </div>
+          </div>
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=80" alt="Kerja Sama Tim Dapur">
+            <div class="overlay">
+              <h4>Kerja Tim Dapur</h4>
+              <span>Operasional</span>
+            </div>
+          </div>
         </div>
       </section>
 
-      <!-- Section 4: Experience / Resume -->
-      <section id="resume" class="section">
-        <h2 class="section-title">Experience</h2>
-        <ul class="timeline">
-          <li>
-            <span class="year">2015 - 2017</span>
-            <p>Turpis metus sit diam purus leo in varius ac quam. Nunc amet tristique volutpat adipiscing vulputate phasellus.</p>
-          </li>
-          <li>
-            <span class="year">2017 - 2018</span>
-            <p>Rings of Uranus the only home we’ve ever known. Permanence of the stars Tunguska event drake equation.</p>
-          </li>
-          <li>
-            <span class="year">2018 - 2020</span>
-            <p>Eget enim aliquam euismod mauris in vitae viverra blandit lectus faucibus diam consequat maecenas.</p>
-          </li>
-          <li>
-            <span class="year">2020 - 2022</span>
-            <p>Tendrils of gossamer clouds, the ash of stellar alchemy tendrils of true gossamer clouds vangelis.</p>
-          </li>
-          <li>
-            <span class="year">2022 - 2025</span>
-            <p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; In nec ipsum risus.</p>
-          </li>
-        </ul>
+      <!-- 04. Experience / Pengalaman -->
+      <section id="experience" class="section">
+        <h2>Pengalaman</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="year">2023 – Sekarang</span>
+            <p>
+              <strong>Senior Frontliner & Kasir — Kopi & Bistro Senja.</strong> Mengelola alur antrean pelanggan, 
+              operasional mesin POS, menangani keluhan tamu secara profesional, serta mengoordinasikan pesanan dengan tim dapur pada jam sibuk.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2021 – 2023</span>
+            <p>
+              <strong>Staff Dapur (Cook Helper) — Restoran Nusantara Rasa.</strong> Bertanggung jawab atas persiapan bahan baku harian (mise en place), 
+              plating makanan cepat dan rapi, serta pemeriksaan kesegaran bahan di area penyimpanan dingin.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2020 – 2021</span>
+            <p>
+              <strong>Crew Outlet — Dapur Cepat Saji.</strong> Menjalankan rotasi tugas antara penggorengan/panggangan, pengemasan pesanan take-away, 
+              hingga melayani pemesanan langsung di konter depan.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2019 – 2020</span>
+            <p>
+              <strong>Waitress / Server — Kafe Ruang Tengah.</strong> Menyambut tamu, menjelaskan rekomendasi menu, mengantar makanan dan minuman, 
+              serta menjaga kebersihan meja dan area makan.
+            </p>
+          </div>
+        </div>
+
+        <div class="cover-letter">
+          <h2>Surat Pengantar</h2>
+          <p class="lead">
+            Dedikasi pada kebersihan dapur dan senyum tulus untuk setiap tamu adalah prinsip kerja yang selalu saya bawa.
+          </p>
+          <p>
+            Bekerja di industri F&B mengajarkan saya arti ketepatan waktu, kerja sama tim, dan ketenangan di bawah tekanan. 
+            Baik saat berada di belakang kompor maupun di balik meja kasir, tujuan saya sama: memastikan setiap pelanggan 
+            menerima hidangan berkualitas dengan pelayanan yang memuaskan.
+          </p>
+        </div>
       </section>
 
-      <!-- Section 5: Skills -->
+      <!-- 05. Skills / Keahlian -->
       <section id="skills" class="section">
-        <h2 class="section-title">Skills</h2>
-        <div class="skills-bars">
-          <div class="skill">
-            <div class="skill-header">
-              <span>Creativity</span>
-              <span class="percent">75%</span>
+        <h2>Keahlian</h2>
+        <div class="skills-grid">
+          <div class="skill-bar">
+            <div class="skill-info">
+              <span>Pelayanan Pelanggan</span>
+              <span>95%</span>
             </div>
-            <div class="progress-track">
-              <div class="progress-fill" style="width: 75%;"></div>
-            </div>
+            <div class="bar"><div class="fill" style="width: 95%;"></div></div>
           </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <span>frontliner</span>
-              <span class="percent">90%</span>
+          <div class="skill-bar">
+            <div class="skill-info">
+              <span>Food Prep & Dapur</span>
+              <span>90%</span>
             </div>
-            <div class="progress-track">
-              <div class="progress-fill" style="width: 90%;"></div>
-            </div>
+            <div class="bar"><div class="fill" style="width: 90%;"></div></div>
           </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <span>Cooking</span>
-              <span class="percent">48%</span>
+          <div class="skill-bar">
+            <div class="skill-info">
+              <span>Sistem Kasir (POS)</span>
+              <span>88%</span>
             </div>
-            <div class="progress-track">
-              <div class="progress-fill" style="width: 48%;"></div>
-            </div>
+            <div class="bar"><div class="fill" style="width: 88%;"></div></div>
           </div>
-
-          <div class="skill">
-            <div class="skill-header">
-              <span>Marketing</span>
-              <span class="percent">62%</span>
+          <div class="skill-bar">
+            <div class="skill-info">
+              <span>Kebersihan & Food Safety</span>
+              <span>92%</span>
             </div>
-            <div class="progress-track">
-              <div class="progress-fill" style="width: 62%;"></div>
-            </div>
+            <div class="bar"><div class="fill" style="width: 92%;"></div></div>
           </div>
         </div>
       </section>
 
-      <!-- Section 6: Contact -->
+      <!-- 06. Contact / Kontak -->
       <section id="contact" class="section contact-section">
         <div class="contact-info">
-          <h2 class="section-title">Get in touch</h2>
+          <h2>Hubungi Saya</h2>
           <p class="lead">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Viverra
-            tristique placerat in massa consectetur quisque nunc fames.
+            Terbuka untuk kesempatan kerja penuh waktu, paruh waktu, maupun kolaborasi di bidang kuliner dan hospitality.
           </p>
-          <p class="muted">
-            Magni dolores eos qui sed quia consequuntur ratione voluptatem sequi
-            nesciunt permano Nence of the stars from which we spring muse about
-            as a patch of light billions upon billions.
-          </p>
-          <p class="muted">
-            Energy hidden in matter a mote of lorem ipsum dust suspended in a
-            sunbeam billions upon ratione voluptatem sequi nesciunt.
-          </p>
-
           <div class="contact-details">
-            <p><strong>ADDRESS:</strong> Jatibening hills</p>
-            <p><strong>EMAIL:</strong> aminaura1234@gmail.com</p>
-            <p><strong>WEBSITE:</strong> www.yourwebsite.com</p>
+            <p><span>ALAMAT:</span> Bandung, Jawa Barat, Indonesia</p>
+            <p><span>EMAIL:</span> amynaura@example.com</p>
+            <p><span>TELEPON:</span> (+62) 812 3456 7890</p>
           </div>
         </div>
 
         <form class="contact-form">
-          <input type="text" placeholder="Name" required />
-          <input type="email" placeholder="Email" required />
-          <input type="text" placeholder="Subject" />
-          <textarea rows="5" placeholder="Message..." required></textarea>
-          <button type="submit" class="btn-send">SEND</button>
+          <input type="text" placeholder="Nama *" required>
+          <input type="email" placeholder="Email *" required>
+          <input type="text" placeholder="Subjek">
+          <textarea rows="4" placeholder="Pesan..."></textarea>
+          <button type="submit" class="btn">KIRIM PESAN</button>
         </form>
       </section>
+
     </main>
   </div>
+
 </body>
 </html>
